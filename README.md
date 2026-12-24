@@ -1,4 +1,5 @@
 # 🌟 Telegram Star Gifts Sender (CLI)
+# NOT WORK / НЕ РАБОТАЕТ
 
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green.svg)
